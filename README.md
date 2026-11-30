@@ -2,7 +2,7 @@
 
 如何根据实验记录估计模型参数，并检验固定参数后能否预测新的实验输出？本仓库整理了 174 篇论文，研究对象包括单细胞、离子通道、突触、神经回路及全脑模型。实验数据涵盖电流钳、电压钳、钙成像、LFP、EEG、MEG 和 fMRI。
 
-**[下载完整资料包](https://github.com/zmneuron/biophysical-model-fitting/releases/download/v2026.11.30/biophysical-model-fitting-research.zip)** · [最新版 Excel](Calibration/计算神经模型_实测数据拟合算法与文献查漏_20261130.xlsx) · [手绘算法图谱与逐项说明](figures/README.md) · [下载可编辑 Excalidraw 总画布](https://github.com/zmneuron/biophysical-model-fitting/releases/download/v2026.11.30/fitting-algorithm-atlas.excalidraw) · [174 篇文献索引](.agents/skills/biophysical-model-fitting/references/index.md)
+**[下载完整资料包](https://github.com/zmneuron/biophysical-model-fitting/releases/latest/download/biophysical-model-fitting-research.zip)** · [最新版 Excel](Calibration/计算神经模型_实测数据拟合算法与文献查漏_20261130.xlsx) · [手绘算法图谱与逐项说明](figures/README.md) · [下载可编辑 Excalidraw 总画布](https://github.com/zmneuron/biophysical-model-fitting/releases/latest/download/fitting-algorithm-atlas.excalidraw) · [174 篇文献索引](.agents/skills/biophysical-model-fitting/references/index.md)
 
 ![模型拟合算法选型总览。由实际刺激、观测读出、误差定义和数据划分，进入局部优化、无梯度搜索、多目标与预算、后验推断、实验设计或独立检验。](figures/00-atlas.png)
 
@@ -23,7 +23,7 @@
 
 | 内容 | 用途 | 文件 |
 |---|---|---|
-| 174 篇实测拟合文献与查漏 | 22 项代表方法，112 篇有专门的实测拟合对照，262 条定量摘录。包含算法、JCR 分区、中科院分区、JIF、检验设计和原文定位 | [实测拟合工作簿](Calibration/计算神经模型_实测数据拟合算法与文献查漏_20261130.xlsx) |
+| 174 篇拟合方法与应用文献 | 22 项代表方法，112 篇有专门的实测拟合对照，262 条定量摘录。包含算法、JCR 分区、中科院分区、JIF、检验设计和原文定位 | [实测拟合工作簿](Calibration/计算神经模型_实测数据拟合算法与文献查漏_20261130.xlsx) |
 | 97 篇扩展调研 | 联合校准、期刊指标、定量摘录和检索记录 | [扩展工作簿](Calibration/计算神经模型多参数联合校准_扩展文献与期刊指标_20261130.xlsx) |
 | 39 篇初版调研 | 核心方法、初始统计与模型验证 | [初版工作簿](Calibration/计算神经模型多参数联合校准_文献调研与统计_20261130.xlsx) |
 | 多参数联合优化实施规范 | 参数空间、评价预算、算法比较与结果报告 | [Word](Calibration/计算神经模型多参数联合优化方法调研与实施规范_20261130.docx) · [Markdown](Calibration/计算神经模型多参数联合优化方法调研与实施规范_20261130.md) |

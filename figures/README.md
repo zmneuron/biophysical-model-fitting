@@ -2,7 +2,7 @@
 
 总画布含七个可单独导航的画框。六张分图共整理 22 项代表拟合方法和 13 项补充方法或验证设计。每项均列出主要优势、适用场景及论文编号。示意曲线用于说明原理。图中的 R 编号链接到文献卡，卡内可查原文、图表位置及验证条件。
 
-**[下载完整 Excalidraw 画布](https://github.com/zmneuron/biophysical-model-fitting/releases/download/v2026.11.30/fitting-algorithm-atlas.excalidraw)** · [浏览画布源文件](fitting-algorithm-atlas.excalidraw) · [查看选型总览](00-atlas.png) · [编辑总览单图](00-atlas.excalidraw)
+**[下载完整 Excalidraw 画布](https://github.com/zmneuron/biophysical-model-fitting/releases/latest/download/fitting-algorithm-atlas.excalidraw)** · [浏览画布源文件](fitting-algorithm-atlas.excalidraw) · [查看选型总览](00-atlas.png) · [编辑总览单图](00-atlas.excalidraw)
 
 | 研究问题 | PNG 预览 | 可编辑单图 |
 |---|---|---|
